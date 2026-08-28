@@ -1,1 +1,1 @@
-Hola Mundo desde el archivo ejemplo1.txt
+Hola Mundo desde el archivo ejemplo1
